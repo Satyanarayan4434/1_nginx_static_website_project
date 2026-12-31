@@ -1,0 +1,80 @@
+:root {
+  color-scheme: dark;
+
+  /* Spacing scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* Type scale */
+  --text-xs: 0.78rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.15rem;
+  --text-xl: 1.4rem;
+  --text-2xl: 2.15rem;
+  --text-display: clamp(2.25rem, 3.8vw + 0.5rem, 4.1rem);
+
+  /* Fonts */
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Onest", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Palette — Deep slate carbon + Nginx emerald + AWS amber */
+  --color-bg: oklch(13% 0.014 252);
+  --color-surface: oklch(17.5% 0.016 252);
+  --color-surface-2: oklch(22% 0.018 252);
+  --color-surface-3: oklch(26% 0.02 252);
+  --color-border: oklch(30% 0.018 252);
+  --color-border-strong: oklch(41% 0.02 252);
+
+  --color-ink: oklch(96% 0.006 250);
+  --color-ink-2: oklch(80% 0.012 252);
+  --color-muted: oklch(68% 0.016 252);
+
+  --color-nginx: oklch(74% 0.165 152);
+  --color-nginx-deep: oklch(66% 0.165 152);
+  --color-nginx-ink: oklch(14% 0.04 152);
+  --color-nginx-soft: oklch(22% 0.045 152);
+  --color-nginx-border: oklch(42% 0.09 152);
+
+  --color-aws: oklch(80% 0.145 78);
+  --color-aws-soft: oklch(23% 0.045 78);
+  --color-aws-border: oklch(44% 0.08 78);
+
+  --color-focus: oklch(74% 0.165 152);
+  --color-highlight: oklch(100% 0 0 / 0.06);
+
+  /* Tinted surface washes */
+  --wash-nginx-page: oklch(74% 0.165 152 / 0.11);
+  --wash-aws-page: oklch(80% 0.145 78 / 0.08);
+  --wash-nginx-tile: oklch(74% 0.165 152 / 0.14);
+  --wash-aws-tile: oklch(80% 0.145 78 / 0.14);
+  --wash-dot-grid: oklch(100% 0 0 / 0.045);
+  --wash-selection: oklch(74% 0.165 152 / 0.28);
+
+  /* Radii & depth */
+  --radius-tile: 18px;
+  --radius-control: 10px;
+  --radius-chip: 8px;
+  --radius-pill: 999px;
+  --shadow-tile: 0 18px 40px -24px oklch(5% 0.01 252 / 0.75), inset 0 1px 0 var(--color-highlight);
+  --shadow-primary: 0 10px 24px -10px oklch(74% 0.165 152 / 0.45), inset 0 1px 0 oklch(100% 0 0 / 0.25);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-micro: 140ms;
+  --dur-short: 240ms;
+  --dur-enter: 520ms;
+
+  /* Layout */
+  --container: 1360px;
+  --z-base: 1;
+  --z-skip: 500;
+}
